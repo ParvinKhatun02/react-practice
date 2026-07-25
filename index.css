@@ -1,0 +1,71 @@
+.header {
+  width: 100%;
+  height: 80px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.logo-container {
+  width: 130px;
+  height: 100%;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+}
+.nav-container > ul {
+  display: flex;
+}
+.nav-container > ul > li {
+  margin: 0px 30px;
+  list-style-type: none;
+  font-size: 20px;
+}
+
+.btn{
+
+height: 45px;
+cursor: pointer;
+border: 2px solid #ccc;
+border-radius: 7px;
+}
+
+.btn:hover{
+    border-color: #007BFF;
+    /* background-color: rgb(193, 191, 191); */
+}
+.res-card{
+    width: 200px;
+    height: 300px;
+    
+    background-color: rgb(254, 254, 168);
+}
+.res-card:hover{
+    border: 1px solid black;
+    cursor: pointer;
+}
+.res-image{
+    height: 200px;
+    width: 190px;
+    /* border: 1px solid black; */
+padding: 5px;
+}
+.image{
+    height: 200px;
+    width: 190px;
+}
+.res-details > h3{
+    margin: 4px;
+}
+.res-details > h4{
+    margin: 2px;
+    font-size: 12px;
+}
+.res-container{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
