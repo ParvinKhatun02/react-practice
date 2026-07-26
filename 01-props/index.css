@@ -1,0 +1,38 @@
+.card{
+    width: 300px;
+    border: 1px solid black;
+}
+
+.proCard{
+    padding: 5px;
+    width: 200px;
+    
+}
+.proCard:hover{
+    border: 1px solid black;
+}
+
+.image{
+    width: 190px;
+    height: 200px;
+}
+.product-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.all-res{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.res-card{
+    width: 300px;
+    padding: 5px;
+}
+.res-card:hover{
+    border: 1px solid black;
+}
+.res-image>img{
+    height: 200px;
+}
