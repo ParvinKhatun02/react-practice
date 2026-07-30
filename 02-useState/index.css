@@ -18,11 +18,16 @@
 }
 .nav-container > ul {
   display: flex;
+  margin-right: 10px;
 }
 .nav-container > ul > li {
   margin: 0px 30px;
   list-style-type: none;
   font-size: 20px;
+}
+.log-in{
+height: 40px;
+
 }
 
 .btn{
@@ -68,4 +73,16 @@ padding: 5px;
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
+}
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 5px;
+}
+.shimmer-card{
+    
+    height: 300px;
+    width: 200px;
+    background-color: #dad3d3;
 }
